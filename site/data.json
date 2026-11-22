@@ -5795,6 +5795,42 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21066516700",
       "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 15,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21076388712",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21076743214",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 19,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21078535128",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 19,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21078535132",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9601,6 +9637,16 @@
           "distance": 170034.90000000002,
           "elevation_gain": 230.0,
           "moving_time": 53849.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21078535128",
+            "21078535132"
+          ],
+          "count": 2,
+          "distance": 85160.6,
+          "elevation_gain": 50.0,
+          "moving_time": 24719.0
         }
       },
       "TrailRun": {
@@ -9870,6 +9916,16 @@
           "distance": 2000.0,
           "elevation_gain": 0.0,
           "moving_time": 2575.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21076388712",
+            "21076743214"
+          ],
+          "count": 2,
+          "distance": 1944.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1881.0
         }
       },
       "WeightTraining": {
@@ -10419,7 +10475,7 @@
       }
     }
   },
-  "generated_at": "2026-11-21T20:44:20.128045+00:00",
+  "generated_at": "2026-11-22T20:54:42.690693+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24632115",
   "repo": "qu42blue/git-sweaty",

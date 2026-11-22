@@ -8370,5 +8370,57 @@
     "start_date_local": "2026-11-20T22:30:00Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-21",
+    "distance": 943.2,
+    "elevation_gain": 0.0,
+    "id": "21076388712",
+    "moving_time": 979.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-21T15:35:52Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-21",
+    "distance": 1000.8,
+    "elevation_gain": 0.0,
+    "id": "21076743214",
+    "moving_time": 902.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-21T16:40:57Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-21",
+    "distance": 42550.6,
+    "elevation_gain": 31.0,
+    "id": "21078535128",
+    "moving_time": 12358.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-21T19:17:45Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-21",
+    "distance": 42610.0,
+    "elevation_gain": 19.0,
+    "id": "21078535132",
+    "moving_time": 12361.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-21T19:17:43Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
