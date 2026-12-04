@@ -8487,5 +8487,44 @@
     "start_date_local": "2026-11-29T13:23:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 981.6,
+    "elevation_gain": 0.0,
+    "id": "21218446100",
+    "moving_time": 2281.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-03T13:14:36Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 12912.0,
+    "elevation_gain": 18.0,
+    "id": "21228422785",
+    "moving_time": 4777.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T10:18:37Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 4565.6,
+    "elevation_gain": 0.0,
+    "id": "21229302861",
+    "moving_time": 1273.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T12:39:11Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
