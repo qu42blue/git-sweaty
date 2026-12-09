@@ -5930,6 +5930,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21260856858",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 15,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21278888851",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21279318458",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10108,6 +10126,16 @@
           "distance": 2318.8,
           "elevation_gain": 0.0,
           "moving_time": 3462.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21278888851",
+            "21279318458"
+          ],
+          "count": 2,
+          "distance": 2809.5,
+          "elevation_gain": 0.0,
+          "moving_time": 2522.0
         }
       },
       "WeightTraining": {
@@ -10657,7 +10685,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T03:57:20.342069+00:00",
+  "generated_at": "2026-12-09T01:07:23.259183+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24632115",
   "repo": "qu42blue/git-sweaty",

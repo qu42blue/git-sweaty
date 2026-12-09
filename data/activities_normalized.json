@@ -8565,5 +8565,31 @@
     "start_date_local": "2026-12-07T07:00:57Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 1097.0,
+    "elevation_gain": 0.0,
+    "id": "21278888851",
+    "moving_time": 988.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-08T15:25:09Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 1712.5,
+    "elevation_gain": 0.0,
+    "id": "21279318458",
+    "moving_time": 1534.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-08T16:00:40Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
