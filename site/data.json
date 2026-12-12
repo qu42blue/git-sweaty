@@ -5975,6 +5975,42 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21294775362",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 0,
+      "name": "Night Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21305519849",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 4,
+      "name": "Morning Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21307199348",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 7,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21314740047",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 0,
+      "name": "Night Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21315643576",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9819,6 +9855,15 @@
           "distance": 16188.0,
           "elevation_gain": 76.0,
           "moving_time": 5802.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21314740047"
+          ],
+          "count": 1,
+          "distance": 27438.0,
+          "elevation_gain": 220.0,
+          "moving_time": 11808.0
         }
       },
       "TrailRun": {
@@ -10182,6 +10227,25 @@
           "distance": 799.6,
           "elevation_gain": 0.0,
           "moving_time": 1299.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21305519849",
+            "21307199348"
+          ],
+          "count": 2,
+          "distance": 2823.6,
+          "elevation_gain": 0.0,
+          "moving_time": 3346.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21315643576"
+          ],
+          "count": 1,
+          "distance": 1167.8,
+          "elevation_gain": 0.0,
+          "moving_time": 1471.0
         }
       },
       "WeightTraining": {
@@ -10731,7 +10795,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:25:44.190495+00:00",
+  "generated_at": "2026-12-12T07:21:40.964291+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24632115",
   "repo": "qu42blue/git-sweaty",
