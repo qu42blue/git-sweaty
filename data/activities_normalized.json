@@ -8864,5 +8864,44 @@
     "start_date_local": "2026-12-16T07:14:27Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1353.7,
+    "elevation_gain": 0.0,
+    "id": "21374518186",
+    "moving_time": 1522.0,
+    "name": "Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T01:17:34Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1054.9,
+    "elevation_gain": 0.0,
+    "id": "21375488684",
+    "moving_time": 1173.0,
+    "name": "Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T03:40:56Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 2061.7,
+    "elevation_gain": 0.0,
+    "id": "21380726839",
+    "moving_time": 1636.0,
+    "name": "Lunch Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T12:27:59Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
