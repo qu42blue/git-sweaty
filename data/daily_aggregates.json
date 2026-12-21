@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:00:03.361737+00:00",
+  "generated_at": "2026-12-21T22:20:12.806384+00:00",
   "years": {
     "2017": {
       "Ride": {
@@ -4294,6 +4294,15 @@
           "distance": 532.9,
           "elevation_gain": 0.0,
           "moving_time": 1151.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21419347315"
+          ],
+          "count": 1,
+          "distance": 402.2,
+          "elevation_gain": 0.0,
+          "moving_time": 1050.0
         }
       },
       "WeightTraining": {
