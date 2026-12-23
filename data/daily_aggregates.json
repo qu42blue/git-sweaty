@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:39:17.896980+00:00",
+  "generated_at": "2026-12-23T20:23:55.312046+00:00",
   "years": {
     "2017": {
       "Ride": {
@@ -3851,6 +3851,16 @@
           "distance": 27438.0,
           "elevation_gain": 220.0,
           "moving_time": 11808.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21443923493",
+            "21444119235"
+          ],
+          "count": 2,
+          "distance": 7605.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2097.0
         }
       },
       "TrailRun": {
@@ -4307,12 +4317,23 @@
         "2026-12-22": {
           "activity_ids": [
             "21427907843",
-            "21431271309"
+            "21431271309",
+            "21438935398"
+          ],
+          "count": 3,
+          "distance": 2300.8,
+          "elevation_gain": 0.0,
+          "moving_time": 3374.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21441523566",
+            "21443284874"
           ],
           "count": 2,
-          "distance": 1470.9,
+          "distance": 3530.0,
           "elevation_gain": 0.0,
-          "moving_time": 2175.0
+          "moving_time": 4489.0
         }
       },
       "WeightTraining": {
