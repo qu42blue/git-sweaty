@@ -6272,6 +6272,33 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21444119235",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 14,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21450517993",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 14,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21450569238",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 15,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21450737804",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10135,6 +10162,17 @@
           "distance": 7605.0,
           "elevation_gain": 0.0,
           "moving_time": 2097.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21450517993",
+            "21450569238",
+            "21450737804"
+          ],
+          "count": 3,
+          "distance": 10716.2,
+          "elevation_gain": 12.0,
+          "moving_time": 2788.0
         }
       },
       "TrailRun": {
@@ -11157,7 +11195,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:23:55.319621+00:00",
+  "generated_at": "2026-12-24T20:26:20.492529+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24632115",
   "repo": "qu42blue/git-sweaty",
