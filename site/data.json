@@ -6299,6 +6299,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21450737804",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21483295081",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10173,6 +10182,15 @@
           "distance": 10716.2,
           "elevation_gain": 12.0,
           "moving_time": 2788.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21483295081"
+          ],
+          "count": 1,
+          "distance": 10493.0,
+          "elevation_gain": 77.0,
+          "moving_time": 3665.0
         }
       },
       "TrailRun": {
@@ -11195,7 +11213,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:15:47.379815+00:00",
+  "generated_at": "2026-12-27T19:23:07.249809+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24632115",
   "repo": "qu42blue/git-sweaty",
