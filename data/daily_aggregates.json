@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:02:05.631830+00:00",
+  "generated_at": "2026-12-29T21:41:50.220902+00:00",
   "years": {
     "2017": {
       "Ride": {
@@ -3881,6 +3881,15 @@
           "distance": 10493.0,
           "elevation_gain": 77.0,
           "moving_time": 3665.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21511607150"
+          ],
+          "count": 1,
+          "distance": 11036.1,
+          "elevation_gain": 51.0,
+          "moving_time": 4027.0
         }
       },
       "TrailRun": {
@@ -4761,6 +4770,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 625.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21505330100"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 57.0
         }
       },
       "Workout": {
