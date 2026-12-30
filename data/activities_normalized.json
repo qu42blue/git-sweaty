@@ -9163,5 +9163,44 @@
     "start_date_local": "2026-12-29T23:58:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 1983.0,
+    "elevation_gain": 2.0,
+    "id": "21522883730",
+    "moving_time": 794.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T23:32:06Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 9730.5,
+    "elevation_gain": 0.0,
+    "id": "21523820041",
+    "moving_time": 2597.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T00:01:55Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 1768.2,
+    "elevation_gain": 20.0,
+    "id": "21524082237",
+    "moving_time": 630.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T01:11:44Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
